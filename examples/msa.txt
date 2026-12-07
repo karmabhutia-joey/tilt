@@ -1,0 +1,12 @@
+MASTER SERVICES AGREEMENT (sample, fictional)
+
+1. Provider shall perform the services described in each statement of work.
+2. Customer shall pay each invoice within 30 days, and late amounts bear interest at 2% per month.
+3. Provider may modify the fees at any time in its sole discretion.
+4. Either party may terminate this Agreement upon 60 days' written notice.
+5. In no event shall Provider's aggregate liability exceed the fees paid in the preceding 3 months.
+6. Customer shall indemnify and hold harmless Provider from all claims arising out of this Agreement.
+7. Each party retains all intellectual property it owned before the Effective Date.
+8. Provider may use Customer's name and logo in its marketing materials.
+9. This Agreement is governed by the laws of New York.
+10. Customer may terminate this Agreement immediately if Provider breaches any provision.

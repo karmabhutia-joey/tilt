@@ -1,0 +1,20 @@
+[project]
+name = "tilt"
+version = "0.1.0"
+description = "An antisymmetric model that scores which party a contract clause favors. Trains locally in seconds; no AI API."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.scripts]
+tilt = "tilt.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tilt"]
+
+[tool.setuptools.package-data]
+tilt = ["model.npz"]

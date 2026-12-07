@@ -1,0 +1,31 @@
+# label (relative to party)	party	other	clause   -- written by hand, NOT generated from the templates
+1	Supplier	Distributor	Supplier may end this agreement whenever it chooses by giving Distributor thirty days' notice.
+-1	Supplier	Distributor	Distributor may end this agreement whenever it chooses by giving Supplier thirty days' notice.
+1	Agency	Talent	Talent shall hold Agency harmless against every claim, loss and expense relating to the engagement.
+-1	Agency	Talent	Agency shall hold Talent harmless against every claim, loss and expense relating to the engagement.
+1	Host	Guest	Host's total responsibility for any loss shall be limited to the booking fee.
+-1	Host	Guest	Guest's total responsibility for any loss shall be limited to the booking fee.
+1	Platform	Merchant	Platform may change these terms at any time by posting an update on its website.
+-1	Platform	Merchant	Merchant may change these terms at any time by posting an update on its website.
+1	Owner	Builder	Builder may not transfer this contract without Owner's prior written approval.
+-1	Owner	Builder	Owner may not transfer this contract without Builder's prior written approval.
+1	Studio	Artist	Artist assigns to Studio all rights in the recordings made under this agreement.
+-1	Studio	Artist	Studio assigns to Artist all rights in the recordings made under this agreement.
+1	Bank	Customer	Customer shall pay all costs of enforcement, including legal fees incurred by Bank.
+-1	Bank	Customer	Bank shall pay all costs of enforcement, including legal fees incurred by Customer.
+1	Insurer	Policyholder	Insurer may cancel the policy immediately if Policyholder breaches any condition.
+-1	Insurer	Policyholder	Policyholder may cancel the policy immediately if Insurer breaches any condition.
+1	Publisher	Author	Author shall not publish a competing work for three years.
+-1	Publisher	Author	Publisher shall not publish a competing work for three years.
+1	Hospital	Physician	Physician waives any right to bring a class action against Hospital.
+-1	Hospital	Physician	Hospital waives any right to bring a class action against Physician.
+1	Carrier	Shipper	Payments made to Carrier are non-refundable under all circumstances.
+1	Operator	User	Operator gives no warranty of any kind and disclaims all implied warranties.
+1	Operator	User	Operator may inspect User's books upon five days' notice.
+0	Supplier	Distributor	Each party will pay its own legal costs in connection with this agreement.
+0	Agency	Talent	This agreement is governed by the laws of Ireland.
+0	Host	Guest	Either party may end this agreement on fourteen days' notice.
+0	Studio	Artist	Neither party may transfer this agreement without the other party's written approval.
+0	Bank	Customer	This agreement may be signed in any number of counterparts.
+0	Owner	Builder	Neither party is liable for indirect or consequential losses.
+0	Publisher	Author	If a provision is found unenforceable, the rest of this agreement continues in force.
